@@ -37,7 +37,7 @@ export const RD = {
     hero: {
         title: {
             rw: [["em", "Ikoranabuhanga"], ["t", " n'"], ["em", "abajyanama b'ubuzima"], ["t", ": igisubizo ku buzima bwo mu mutwe mu Rwanda."]],
-            en: [["t", "A "], ["em", "community health workers-guided"], ["t", " "], ["em", "digital intervention"], ["t", " for major depressive disorder in Rwanda."]],
+            en: [["t", "A "], ["em", "community health worker-guided"], ["t", " "], ["em", "digital intervention"], ["t", " for major depressive disorder in Rwanda."]],
         },
         primary: { rw: "Itabire ukanze hano", en: "Take part" },
         secondary: { rw: "Menya byinshi", en: "Learn more" },
@@ -120,14 +120,23 @@ export const RD = {
             rw: "Kuzuza ibibazo by'ibanze ntibivuze ko uhita wemererwa kwinjira mu bushakashatsi. Niba wujuje ibisabwa, itsinda ryacu rizakuvugisha.",
             en: "Completing the screening questions does not mean that you are enrolled in the study. If you are eligible, our team will contact you.",
         },
-        stepsGif: `${IMG}/steps-rw.gif`,
-        stepsEn: [
-            ["Screening", "Answer the screening questions (PHQ-9) to check whether you are eligible."],
-            ["Clinical interview", "A phone interview with a clinical psychologist (SCID-5)."],
-            ["Informed consent", "Sign the electronic informed consent (e-consent)."],
-            ["Randomization", "You are randomized to one of the two groups."],
-            ["Assessments", "Complete online questionnaires, including the assessments at 3 and 6 months."],
-        ],
+        // Order: consent comes before the clinical (SCID-5) interview.
+        steps: {
+            rw: [
+                ["Isuzuma ry'ibanze", "Gusubiza ibibazo by'ibanze bigamije kureba niba wujuje ibisabwa."],
+                ["Kwiyemerera k'Uwitabiriye", "Gushyira umukono ahabugenewe wemera kwitabira (e-consent)."],
+                ["Ikiganiro cy'Ibanze", "Uzagirana ikiganiro kuri telefone n'inzobere mu by'imitekerereze (clinical psychologist), kugira ngo harebwe ko wujuje ibisabwa byose."],
+                ["Tombola y'Amatsinda", "Uzashyirwa muri imwe muri porogaramu ebyiri hifashishijwe tombola."],
+                ["Kuzuza Ibibazo", "Buri byumweru bibiri (mu gihe cy'ibyumweru 8 bya mbere), ku cyumweru cya 10 (gahunda irangiye), no ku mezi 6."],
+            ],
+            en: [
+                ["Screening", "Answer the screening questions (PHQ-9) to check whether you are eligible."],
+                ["Informed consent", "Sign the electronic informed consent (e-consent)."],
+                ["Clinical interview", "A phone interview with a clinical psychologist (SCID-5) to confirm that you are eligible."],
+                ["Randomization", "You are randomized to one of the two groups."],
+                ["Assessments", "Complete online questionnaires every two weeks for the first 8 weeks, at week 10, and at 6 months."],
+            ],
+        },
     },
 
     photos: {
@@ -213,8 +222,8 @@ export const RD = {
             en: "Your program is in the Therapieland app. Install it on your phone, then log in with the email address and password provided by our team.",
         },
         g2: {
-            rw: "Injira ku rubuga rwizewe rw'amakuru ukoresheje izina n'ijambo ry'ibanga wahawe.",
-            en: "Log in to the secure website with the username and password provided by our team.",
+            rw: "Injira ku rubuga rwizewe rw'amakuru ukoresheje imeyili n'ijambo ry'ibanga wahawe.",
+            en: "Log in to the secure website with the email address and password provided by our team.",
         },
         getIt: { rw: "Yikure kuri", en: "Get it on" },
         login: { rw: "Injira", en: "Log in" },
