@@ -194,15 +194,11 @@ export default function RedesignHome({ news = [], heroVideo }) {
                             <div><a className="rd-btn rd-btn-lg" href={RD.surveyUrl} target="_blank" rel="noreferrer">{L(RD.hero.primary)}</a></div>
                         </div>
                         <div className="rd-steps-visual">
-                            {lang === "rw" ? (
-                                <img src={RD.eligibility.stepsGif} alt="Intambwe 5 zo kwinjira mu bushakashatsi bwa GAF-Rwanda" />
-                            ) : (
-                                <ol className="rd-step-list">
-                                    {RD.eligibility.stepsEn.map(([t, d], i) => (
+                            <ol className="rd-step-list">
+                                    {L(RD.eligibility.steps).map(([t, d], i) => (
                                         <li key={t}><span className={`rd-step-n n${i + 1}`}>{i + 1}</span><span><strong>{t}</strong><br />{d}</span></li>
                                     ))}
                                 </ol>
-                            )}
                         </div>
                     </div>
                 </div>

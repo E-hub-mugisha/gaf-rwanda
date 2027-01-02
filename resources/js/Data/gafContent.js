@@ -16,7 +16,7 @@ export const defaultSite = {
         { label: "LinkedIn", url: "https://www.linkedin.com/company/guided-act-feel-rwanda/" },
         { label: "TikTok", url: "https://vm.tiktok.com/ZS9fRjheTpVGf-rmBbH/" },
         { label: "YouTube", url: "#" },
-        { label: "Thread", url: "https://thread.com/gafrwanda" },
+        { label: "Threads", url: "https://www.threads.com/@gafrwanda" },
     ],
 
     partners: [
@@ -494,9 +494,9 @@ export const content = {
             eyebrow: "IBYABAYE N’AMAFOTO",
             title: "Ibyabaye n’amafoto.",
             intro: "Amahugurwa, amafoto, amakuru mashya.",
-            eventsTitle: "Trainings & Workshops",
+            eventsTitle: "Amahugurwa n’inama",
             eventsIntro: "Amafoto y’amahugurwa n’inama zabaye",
-            galleryTitle: "Photo Gallery",
+            galleryTitle: "Amafoto",
             galleryIntro: "Amafoto n’amashusho y’ubukangurambaga, urugero: “Ese umuntu wese ashobora kugira agahinda gakabije?” (#WorldMentalHealthDay #GAFRwanda).",
             upcoming: "Biteganyijwe",
             ongoing: "Birakomeje",
@@ -651,9 +651,9 @@ export const content = {
             },
         },
         eventsPage: {
-            pageTitle: "Trainings & Workshops | GAF Rwanda",
+            pageTitle: "Amahugurwa n’inama | GAF Rwanda",
             eyebrow: "IBYABAYE N’AMAFOTO",
-            title: "Trainings & Workshops",
+            title: "Amahugurwa n’inama",
             intro: "Amafoto y’amahugurwa n’inama zabaye:",
             topics: [
                 "Amahugurwa ku bakozi cyangwa abashakashatsi.",
@@ -733,10 +733,10 @@ export const content = {
             related: "Amakuru afitanye isano",
         },
         galleryPage: {
-            pageTitle: "Photo Gallery | GAF Rwanda",
+            pageTitle: "Amafoto | GAF Rwanda",
 
             eyebrow: "IBYABAYE N’AMAFOTO",
-            title: "Photo Gallery",
+            title: "Amafoto",
             intro: "Amafoto n’amashusho y’ubukangurambaga, urugero: “Ese umuntu wese ashobora kugira agahinda gakabije?” (#WorldMentalHealthDay #GAFRwanda).",
             topics: [
                 "Amahugurwa n'inama.",

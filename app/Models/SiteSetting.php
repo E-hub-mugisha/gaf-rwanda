@@ -28,7 +28,7 @@ class SiteSetting extends Model
         'instagram_url' => 'https://www.instagram.com/gafrwanda?exln=MXFmc2owcXV5a2NoMw==',
         'linkedin_url' => 'https://www.linkedin.com/company/guided-act-feel-rwanda/',
         'tiktok_url' => 'https://vm.tiktok.com/ZS9fRjheTpVGf-rmBbH/',
-        'threads_url' => 'https://thread.com/gafrwanda',
+        'threads_url' => 'https://www.threads.com/@gafrwanda',
         'youtube_url' => null,
         'x_url' => null,
 
